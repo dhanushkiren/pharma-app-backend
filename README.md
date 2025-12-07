@@ -12,3 +12,7 @@ If you want to test the backend use the swagger UI
 
 modify the .env files to connect with the backend (if you want to connect mongodb cluster change the url or use as it is in the local)
 
+also i have added the seed_database.py to add some sample products and partners in the DB. ( also make sure you have changed the product and parter image URL )
+
+to run the seed_database.py use `python seed_database.py`
+
